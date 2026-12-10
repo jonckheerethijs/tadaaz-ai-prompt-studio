@@ -1,0 +1,10 @@
+// Extra instructie voor AI-getagde frames met entry.ai.removeAiBackground: het resultaat moet een gewone foto blijven (geen illustratie-stijl), maar met een effen achtergrondkleur die niet in het onderwerp voorkomt, zodat die nadien automatisch verwijderd kan worden.
+
+AI_REFERENCE_WITH_CLIENT_PHOTO_HIDDEN_PROMPT = 'Bij deze aanvraag zijn twee afbeeldingen meegegeven, elk apart gelabeld: een referentieafbeelding (de basisscène/compositie die wij als merk hebben opgemaakt) en een foto van de klant. Vervang de personen of onderdelen uit de referentieafbeelding door de overeenkomstige personen of onderdelen uit de foto van de klant, en behoud daarbij de compositie, sfeer en stijl van de referentieafbeelding — tenzij de prompt hieronder iets anders vraagt. Volg exact wat hieronder gevraagd wordt.';
+
+AI_REFERENCE_ONLY_HIDDEN_PROMPT = 'Bij deze aanvraag is één afbeelding meegegeven, gelabeld "Referentieafbeelding:". Gebruik die als stijl- en compositievoorbeeld (kleurgebruik, sfeer, opstelling) voor een nieuwe afbeelding volgens de prompt hieronder.';
+
+
+// Extra instructie voor AI-getagde frames met entry.ai.removeAiBackground: het resultaat moet een gewone foto blijven (geen illustratie-stijl), maar met een effen achtergrondkleur die niet in het onderwerp voorkomt, zodat die nadien automatisch verwijderd kan worden.
+
+AI_REMOVE_BACKGROUND_HIDDEN_PROMPT = 'Gebruik een effen, uniforme achtergrondkleur die de volledige achtergrond vult en die duidelijk contrasteert met het onderwerp: kies een verzadigde kleur die nergens in het onderwerp zelf voorkomt, zodat de achtergrond nadien perfect losgemaakt kan worden. Voeg geen schaduw, drop shadow, rand of outline toe aan de achtergrond. Dit blijft een gewone, fotorealistische afbeelding, geen illustratie of tekening.';

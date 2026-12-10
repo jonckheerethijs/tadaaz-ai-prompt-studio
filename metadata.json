@@ -1,0 +1,6 @@
+{
+  "name": "Prompt & Variance Studio",
+  "description": "A warm minimal workbench for testing dual-prompt AI image generation and modification across 8 independent renders with customer aspect-ratio matching and before/after comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
